@@ -1,3 +1,4 @@
+## Available functions
 [tocstart]: # (toc start)
 
   * [begin](#begin)
