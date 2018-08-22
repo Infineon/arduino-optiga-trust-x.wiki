@@ -1,3 +1,24 @@
+[tocstart]: # (toc start)
+
+  * [begin](#begin)
+  * [reset](#reset)
+  * [checkChip](#checkChip)
+  * [getCertificate](#getCertificate)
+  * [getPublicKey](#getPublicKey)
+  * [getUniqueID](#getUniqueID)
+  * [getRandom](#getRandom)
+  * [getCurrentLimit](#getCurrentLimit)
+  * [setCurrentLimit](#setCurrentLimit)
+  * [getLastErrorCodes](#getLastErrorCodes)
+  * [sha256](#sha256)
+  * [calculateSignature](#calculateSignature)
+  * [formatSignature](#formatSignature)
+  * [verifySignature](#verifySignature)
+  * [sharedSecret](#sharedSecret)
+  * [generateKeypair](#generateKeypair)
+
+[tocend]: # (toc end)
+
 ## <a name="begin"></a>begin
 
   * **Prototype**
